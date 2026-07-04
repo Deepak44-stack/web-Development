@@ -1,0 +1,226 @@
+:root {
+  --clr-neutral-900: hsl(0, 0%, 7%);
+  --clr-neutral-800: hsl(0, 0%, 15%);
+  --clr-neutral-500: hsl(240, 3%, 46%);
+  --clr-neutral-400: hsl(240, 1%, 59%);
+  --clr-neutral-0: hsl(0, 0%, 100%);
+  --clr-blue-600: hsl(214, 100%, 55%);
+  --clr-blue-400: hsl(210, 100%, 65%);
+  --clr-red-500: hsl(354, 63%, 57%);
+  --clr-green-500: hsl(140, 63%, 57%);
+  --clr-yellow-400: hsl(49, 85%, 70%);
+
+  --font-main: "Sora", sans-serif;
+  --font-size: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--clr-neutral-0);
+  background-color: var(--clr-neutral-900);
+}
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+header {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo img {
+  max-width: 50px;
+  height: auto;
+}
+.label {
+  color: var(--clr-neutral-400);
+  margin-left: 5px;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.timing,
+.difficulty {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.timing .option {
+  padding-right: 15px;
+  border-right: 1px solid var(--clr-neutral-500);
+}
+.timing .value {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.option.time {
+  border-right: none;
+}
+.tags .tag {
+  border: 1px solid var(--clr-neutral-400);
+  border-radius: 8px;
+  padding: 3px 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  font-size: 0.9em;
+}
+
+.tags .tag:hover {
+  border-color: var(--clr-neutral-0);
+  color: var(--clr-neutral-0);
+  transform: scale(1.05);
+}
+
+.tag.active {
+  border-color: var(--clr-blue-400);
+  color: var(--clr-blue-400);
+  background-color: rgba(53, 127, 224, 0.1);
+  font-weight: 600;
+}
+.typebox {
+  padding: 40px 20px;
+  position: relative;
+  min-height: 150px;
+  cursor: text;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.02);
+  transition: all 0.3s ease;
+}
+
+.typebox:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.typebox .texts {
+  font-size: 1.5em;
+  line-height: 1.7;
+  color: var(--clr-neutral-400);
+  position: relative;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.typebox .texts span {
+  position: relative;
+  display: inline;
+  transition:
+    color 0.1s ease,
+    background-color 0.1s ease;
+}
+.blurred {
+  filter: blur(12px);
+}
+.hidden {
+  display: none !important;
+}
+.current {
+  background-color: var(--clr-blue-600);
+  color: var(--clr-neutral-0);
+  border-radius: 2px;
+  padding: 2px 1px;
+  animation: pulse 0.8s infinite;
+}
+
+.correct {
+  color: var(--clr-green-500);
+  font-weight: 500;
+}
+
+.incorrect {
+  color: var(--clr-red-500);
+  font-weight: 500;
+  background-color: rgba(244, 85, 85, 0.15);
+  border-radius: 2px;
+  padding: 0 1px;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+    background-color: var(--clr-blue-600);
+  }
+  50% {
+    opacity: 0.7;
+    background-color: var(--clr-blue-400);
+  }
+}
+
+@keyframes blink {
+  0%,
+  49% {
+    border-left-color: var(--clr-blue-600);
+  }
+  50%,
+  100% {
+    border-left-color: transparent;
+  }
+}
+#hidden-input {
+  width: 0px;
+  border: none;
+  height: 0px;
+}
+
+.starter {
+  position: absolute;
+  left: 50%;
+  top: 45%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+.starter p {
+  color: var(--clr-neutral-500);
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+button {
+  padding: 12px 24px;
+  background-color: var(--clr-blue-600);
+  border-radius: 10px;
+  color: var(--clr-neutral-0);
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: var(--clr-blue-400);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,110 @@
+/*Normalize css*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+}
+body {
+  background-color: hsl(30, 54%, 90%);
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  color: hsl(30, 10%, 34%);
+}
+
+img {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Young Serif", serif;
+}
+li {
+  margin-bottom: 10px;
+}
+
+.container {
+  background-color: #fff;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 60px;
+  padding: 40px;
+  border-radius: 25px;
+}
+.recipe-image {
+  border-radius: 30px;
+  overflow: hidden;
+}
+.preparation-time {
+  background-color: hsl(330, 100%, 98%);
+  padding: 15px;
+  padding-left: 30px;
+}
+.preparation-time h4 {
+  font-size: 28px;
+  font-family: "Outfit", sans-serif;
+  color: hsl(332, 51%, 31%);
+}
+
+.Nutrition{
+  margin-top: 30px;
+}
+.Nutrition h2{
+font-family: 'Young Serif', serif;
+color:hsl(14, 45%, 35%);
+margin-bottom: 10px;
+
+}
+.Nutrition p{
+  font-size: 14px;
+  color: hsl{ 10,10%,34%};
+
+}
+
+/* Table styling  */
+.Nutrition table{
+  width:100%;
+  border-collapse: collapse;
+
+}
+.Nutrition tr{
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+.Nutrition trL last-child{
+  border-bottom: none;
+
+}
+.Nutrition td{
+  padding: 12px 0;
+  font-size: 15px;
+  color: hsl(30, 10%, 34%);
+
+}
+/*Left colunn*/
+.Nutrition td:first-child{
+  padding-left: 20px;
+}
+/* right column */
+
+.Nutrition td:last-child{
+  text-align:right;
+  font-weight:700;
+  color: hsl(14, 45%.35%);
+  padding-right:20px;
+
+}
+.ingredients h2, .instructions h2{
+  font-family: 'Young Serif', serif;
+  color: hsl(14, 45%, 35%);
+  margin-bottom:10px;
+
+}

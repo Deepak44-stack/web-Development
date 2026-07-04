@@ -1,0 +1,1311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HShop — Curated Essentials</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ═══════════════════════════════════════
+       ANNOUNCEMENT BAR
+  ═══════════════════════════════════════ -->
+    <div class="announcement-bar">
+      <span
+        >Free shipping on orders over $75 &nbsp;·&nbsp; New arrivals every
+        Friday &nbsp;·&nbsp; 30-day returns</span
+      >
+    </div>
+
+    <!-- ═══════════════════════════════════════
+       HEADER
+  ═══════════════════════════════════════ -->
+    <header class="site-header">
+      <div class="header-inner">
+        <!-- Logo -->
+        <a href="#" class="logo" aria-label="HShop Home">
+          <span class="logo-h">H</span><span class="logo-shop">shop</span>
+        </a>
+
+        <!-- Primary Nav -->
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#" class="nav-link">New In</a>
+          <a href="#" class="nav-link">Men</a>
+          <a href="#" class="nav-link">Women</a>
+          <a href="#" class="nav-link">Accessories</a>
+          <a href="#" class="nav-link"
+            >Sale <span class="sale-badge">−40%</span></a
+          >
+        </nav>
+
+        <!-- Search Bar (FUNCTIONAL — implement your own logic here) -->
+        <div class="search-wrapper" id="searchWrapper">
+          <div class="search-bar">
+            <svg
+              class="search-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              type="text"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search products…"
+              autocomplete="off"
+              aria-label="Search products"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="searchDropdown"
+            />
+            <button
+              class="search-clear"
+              id="searchClear"
+              aria-label="Clear search"
+              hidden
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Search Dropdown — populated with mock data for UI preview -->
+          <div
+            class="search-dropdown"
+            id="searchDropdown"
+            role="listbox"
+            aria-label="Search suggestions"
+            hidden
+          >
+            <div class="dropdown-section-label">Products</div>
+
+            <!-- Result Item Template (repeat as needed) -->
+            <a href="#" class="dropdown-item" role="option">
+              <div class="di-image">
+                <img
+                  src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=80&q=80"
+                  alt="Classic Runner Sneaker"
+                  loading="lazy"
+                />
+              </div>
+              <div class="di-info">
+                <span class="di-name">Classic Runner Sneaker</span>
+                <span class="di-category">Footwear</span>
+              </div>
+              <span class="di-price">$89.00</span>
+            </a>
+
+            <a href="#" class="dropdown-item" role="option">
+              <div class="di-image">
+                <img
+                  src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=80&q=80"
+                  alt="Oversized Cotton Tee"
+                  loading="lazy"
+                />
+              </div>
+              <div class="di-info">
+                <span class="di-name">Oversized Cotton Tee</span>
+                <span class="di-category">Tops</span>
+              </div>
+              <span class="di-price">$34.00</span>
+            </a>
+
+            <a href="#" class="dropdown-item" role="option">
+              <div class="di-image">
+                <img
+                  src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=80&q=80"
+                  alt="Structured Leather Bag"
+                  loading="lazy"
+                />
+              </div>
+              <div class="di-info">
+                <span class="di-name">Structured Leather Bag</span>
+                <span class="di-category">Accessories</span>
+              </div>
+              <span class="di-price">$145.00</span>
+            </a>
+
+            <a href="#" class="dropdown-item" role="option">
+              <div class="di-image">
+                <img
+                  src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=80&q=80"
+                  alt="Slim Chino Trousers"
+                  loading="lazy"
+                />
+              </div>
+              <div class="di-info">
+                <span class="di-name">Slim Chino Trousers</span>
+                <span class="di-category">Bottoms</span>
+              </div>
+              <span class="di-price">$72.00</span>
+            </a>
+
+            <a href="#" class="dropdown-item" role="option">
+              <div class="di-image">
+                <img
+                  src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=80&q=80"
+                  alt="Minimalist Watch"
+                  loading="lazy"
+                />
+              </div>
+              <div class="di-info">
+                <span class="di-name">Minimalist Watch</span>
+                <span class="di-category">Accessories</span>
+              </div>
+              <span class="di-price">$210.00</span>
+            </a>
+
+            <div class="dropdown-footer">
+              <a href="#" class="view-all-link"
+                >View all results <span class="vа-arrow">→</span></a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <button class="action-btn" aria-label="Account">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+          <button class="action-btn" aria-label="Wishlist">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              />
+            </svg>
+          </button>
+          <button class="action-btn cart-btn" aria-label="Cart">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <path d="M16 10a4 4 0 0 1-8 0" />
+            </svg>
+            <span class="cart-count">3</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════
+       HERO BANNER
+  ═══════════════════════════════════════ -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Spring / Summer 2025</p>
+        <h1 class="hero-title">Dress with<br /><em>intention.</em></h1>
+        <p class="hero-sub">Curated pieces for the considered wardrobe.</p>
+        <div class="hero-cta-group">
+          <a href="#" class="btn btn-primary">Shop the Collection</a>
+          <a href="#" class="btn btn-ghost">Explore Lookbook</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img
+            src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=900&q=85"
+            alt="Spring collection editorial"
+          />
+          <div class="hero-tag">New In</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       CATEGORY STRIP
+  ═══════════════════════════════════════ -->
+    <section class="category-strip">
+      <div class="container">
+        <div class="category-grid">
+          <a href="#" class="category-card">
+            <div class="cc-image">
+              <img
+                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&q=80"
+                alt="Women"
+                loading="lazy"
+              />
+            </div>
+            <span class="cc-label">Women</span>
+          </a>
+          <a href="#" class="category-card">
+            <div class="cc-image">
+              <img
+                src="https://images.unsplash.com/photo-1520975954732-35dd22299614?w=400&q=80"
+                alt="Men"
+                loading="lazy"
+              />
+            </div>
+            <span class="cc-label">Men</span>
+          </a>
+          <a href="#" class="category-card">
+            <div class="cc-image">
+              <img
+                src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&q=80"
+                alt="Accessories"
+                loading="lazy"
+              />
+            </div>
+            <span class="cc-label">Accessories</span>
+          </a>
+          <a href="#" class="category-card">
+            <div class="cc-image">
+              <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80"
+                alt="Footwear"
+                loading="lazy"
+              />
+            </div>
+            <span class="cc-label">Footwear</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       MAIN CONTENT — FILTERS + PRODUCTS
+  ═══════════════════════════════════════ -->
+    <main class="shop-main">
+      <div class="container">
+        <div class="shop-layout">
+          <!-- ── SIDEBAR FILTERS ── -->
+          <aside class="filter-sidebar" aria-label="Product filters">
+            <div class="filter-header">
+              <h2 class="filter-title">Filter</h2>
+              <button class="filter-reset">Clear all</button>
+            </div>
+
+            <!-- Category Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="true">
+                <span>Category</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body">
+                <label class="filter-checkbox">
+                  <input type="checkbox" checked /> <span>All</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" /> <span>Women</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" /> <span>Men</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" /> <span>Accessories</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" /> <span>Footwear</span>
+                </label>
+                <label class="filter-checkbox">
+                  <input type="checkbox" /> <span>Outerwear</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Price Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="true">
+                <span>Price Range</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body">
+                <div class="price-range-display">
+                  <span>$0</span><span>$500</span>
+                </div>
+                <input
+                  type="range"
+                  class="price-slider"
+                  min="0"
+                  max="500"
+                  value="500"
+                  aria-label="Maximum price"
+                />
+                <div class="price-inputs">
+                  <div class="price-input-wrap">
+                    <label>Min</label>
+                    <input
+                      type="number"
+                      class="price-input"
+                      placeholder="0"
+                      min="0"
+                      max="500"
+                    />
+                  </div>
+                  <span class="price-dash">—</span>
+                  <div class="price-input-wrap">
+                    <label>Max</label>
+                    <input
+                      type="number"
+                      class="price-input"
+                      placeholder="500"
+                      min="0"
+                      max="500"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Size Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="true">
+                <span>Size</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body">
+                <div class="size-grid">
+                  <button class="size-btn active">XS</button>
+                  <button class="size-btn">S</button>
+                  <button class="size-btn">M</button>
+                  <button class="size-btn">L</button>
+                  <button class="size-btn">XL</button>
+                  <button class="size-btn">XXL</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Color Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="true">
+                <span>Colour</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body">
+                <div class="color-swatches">
+                  <button
+                    class="color-swatch active"
+                    style="--swatch: #1a1a1a"
+                    aria-label="Black"
+                    title="Black"
+                  ></button>
+                  <button
+                    class="color-swatch"
+                    style="--swatch: #f5f0eb"
+                    aria-label="Cream"
+                    title="Cream"
+                  ></button>
+                  <button
+                    class="color-swatch"
+                    style="--swatch: #8c7b6b"
+                    aria-label="Tan"
+                    title="Tan"
+                  ></button>
+                  <button
+                    class="color-swatch"
+                    style="--swatch: #4a5568"
+                    aria-label="Slate"
+                    title="Slate"
+                  ></button>
+                  <button
+                    class="color-swatch"
+                    style="--swatch: #c1846f"
+                    aria-label="Terracotta"
+                    title="Terracotta"
+                  ></button>
+                  <button
+                    class="color-swatch"
+                    style="--swatch: #2d5a4e"
+                    aria-label="Forest"
+                    title="Forest"
+                  ></button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Brand Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="false">
+                <span>Brand</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body" hidden>
+                <label class="filter-checkbox"
+                  ><input type="checkbox" /> <span>Arket</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="checkbox" /> <span>COS</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="checkbox" /> <span>Norse Projects</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="checkbox" /> <span>A.P.C.</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="checkbox" /> <span>Totême</span></label
+                >
+              </div>
+            </div>
+
+            <!-- Rating Filter -->
+            <div class="filter-group">
+              <button class="filter-group-toggle" aria-expanded="false">
+                <span>Customer Rating</span>
+                <svg
+                  class="toggle-chevron"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="filter-group-body" hidden>
+                <label class="filter-checkbox"
+                  ><input type="radio" name="rating" checked />
+                  <span>All ratings</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="radio" name="rating" />
+                  <span>⭐⭐⭐⭐⭐ &nbsp;5 stars</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="radio" name="rating" />
+                  <span>⭐⭐⭐⭐ &nbsp;4+ stars</span></label
+                >
+                <label class="filter-checkbox"
+                  ><input type="radio" name="rating" />
+                  <span>⭐⭐⭐ &nbsp;3+ stars</span></label
+                >
+              </div>
+            </div>
+          </aside>
+
+          <!-- ── PRODUCT GRID ── -->
+          <section class="product-section">
+            <!-- Toolbar -->
+            <div class="product-toolbar">
+              <p class="result-count"><strong>248</strong> products</p>
+              <div class="toolbar-right">
+                <div class="sort-wrap">
+                  <label for="sortSelect" class="sr-only">Sort by</label>
+                  <select id="sortSelect" class="sort-select">
+                    <option>Featured</option>
+                    <option>Newest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Best Selling</option>
+                    <option>Top Rated</option>
+                  </select>
+                </div>
+                <div class="view-toggle">
+                  <button
+                    class="view-btn active"
+                    aria-label="Grid view"
+                    data-view="grid"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <rect x="3" y="3" width="7" height="7" />
+                      <rect x="14" y="3" width="7" height="7" />
+                      <rect x="3" y="14" width="7" height="7" />
+                      <rect x="14" y="14" width="7" height="7" />
+                    </svg>
+                  </button>
+                  <button
+                    class="view-btn"
+                    aria-label="List view"
+                    data-view="list"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <line x1="8" y1="6" x2="21" y2="6" />
+                      <line x1="8" y1="12" x2="21" y2="12" />
+                      <line x1="8" y1="18" x2="21" y2="18" />
+                      <line x1="3" y1="6" x2="3.01" y2="6" />
+                      <line x1="3" y1="12" x2="3.01" y2="12" />
+                      <line x1="3" y1="18" x2="3.01" y2="18" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Active Filters Chips -->
+            <div class="active-filters">
+              <span class="filter-chip"
+                >Black <button aria-label="Remove black filter">×</button></span
+              >
+              <span class="filter-chip"
+                >XS <button aria-label="Remove XS filter">×</button></span
+              >
+            </div>
+
+            <!-- Products -->
+            <div class="product-grid" id="productGrid">
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80"
+                    alt="Oversized Cotton Tee"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <span class="pc-badge">New</span>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Tops</span>
+                  <h3 class="pc-name"><a href="#">Oversized Cotton Tee</a></h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$34.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                      <span class="pc-dot" style="--c: #f5f0eb"></span>
+                      <span class="pc-dot" style="--c: #8c7b6b"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80"
+                    alt="Classic Runner Sneaker"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Footwear</span>
+                  <h3 class="pc-name">
+                    <a href="#">Classic Runner Sneaker</a>
+                  </h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$89.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                      <span class="pc-dot" style="--c: #f5f0eb"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&q=80"
+                    alt="Structured Leather Bag"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <span class="pc-badge pc-badge--sale">−20%</span>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Accessories</span>
+                  <h3 class="pc-name">
+                    <a href="#">Structured Leather Bag</a>
+                  </h3>
+                  <div class="pc-meta">
+                    <div>
+                      <span class="pc-price">$116.00</span>
+                      <span class="pc-price-old">$145.00</span>
+                    </div>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #8c7b6b"></span>
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=500&q=80"
+                    alt="Slim Chino Trousers"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Bottoms</span>
+                  <h3 class="pc-name"><a href="#">Slim Chino Trousers</a></h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$72.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #4a5568"></span>
+                      <span class="pc-dot" style="--c: #8c7b6b"></span>
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
+                    alt="Minimalist Watch"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <span class="pc-badge">New</span>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Accessories</span>
+                  <h3 class="pc-name"><a href="#">Minimalist Watch</a></h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$210.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #f5f0eb"></span>
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=500&q=80"
+                    alt="Linen Shirt Dress"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Dresses</span>
+                  <h3 class="pc-name"><a href="#">Linen Shirt Dress</a></h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$98.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #f5f0eb"></span>
+                      <span class="pc-dot" style="--c: #c1846f"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&q=80"
+                    alt="Wool Overcoat"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <span class="pc-badge pc-badge--sale">−30%</span>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Outerwear</span>
+                  <h3 class="pc-name"><a href="#">Wool Overcoat</a></h3>
+                  <div class="pc-meta">
+                    <div>
+                      <span class="pc-price">$245.00</span>
+                      <span class="pc-price-old">$350.00</span>
+                    </div>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                      <span class="pc-dot" style="--c: #8c7b6b"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="product-card">
+                <div class="pc-image-wrap">
+                  <img
+                    src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500&q=80"
+                    alt="Trail Running Shoe"
+                    loading="lazy"
+                  />
+                  <button class="pc-wishlist" aria-label="Add to wishlist">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                    >
+                      <path
+                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                      />
+                    </svg>
+                  </button>
+                  <div class="pc-actions">
+                    <button class="pc-atc">Add to Cart</button>
+                    <button class="pc-quick" aria-label="Quick view">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"
+                        />
+                        <circle cx="12" cy="12" r="3" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+                <div class="pc-info">
+                  <span class="pc-category">Footwear</span>
+                  <h3 class="pc-name"><a href="#">Trail Running Shoe</a></h3>
+                  <div class="pc-meta">
+                    <span class="pc-price">$120.00</span>
+                    <div class="pc-colors">
+                      <span class="pc-dot" style="--c: #2d5a4e"></span>
+                      <span class="pc-dot" style="--c: #1a1a1a"></span>
+                      <span class="pc-dot" style="--c: #c1846f"></span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- /product-grid -->
+
+            <!-- Pagination -->
+            <div class="pagination">
+              <button class="page-btn" disabled aria-label="Previous page">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <span class="page-ellipsis">…</span>
+              <button class="page-btn">12</button>
+              <button class="page-btn" aria-label="Next page">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+            </div>
+          </section>
+        </div>
+        <!-- /shop-layout -->
+      </div>
+      <!-- /container -->
+    </main>
+
+    <!-- ═══════════════════════════════════════
+       NEWSLETTER STRIP
+  ═══════════════════════════════════════ -->
+    <section class="newsletter-strip">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="nl-text">
+            <h2>Stay in the loop.</h2>
+            <p>New arrivals, exclusive offers, no noise.</p>
+          </div>
+          <div class="nl-form">
+            <input
+              type="email"
+              placeholder="Your email address"
+              aria-label="Email address"
+            />
+            <button class="btn btn-primary">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo logo--footer">
+              <span class="logo-h">H</span><span class="logo-shop">shop</span>
+            </a>
+            <p class="footer-tagline">
+              Curated essentials for the considered wardrobe.
+            </p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a href="#" aria-label="Pinterest" class="social-link">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .9-.57 2.24-.87 3.48-.25 1.04.52 1.89 1.54 1.89 1.85 0 3.1-2.38 3.1-5.2 0-2.14-1.44-3.65-3.5-3.65-2.38 0-3.78 1.79-3.78 3.64 0 .72.28 1.49.62 1.91.07.08.08.15.06.23-.06.26-.2.84-.23.95-.04.15-.13.18-.3.11-1.12-.52-1.82-2.16-1.82-3.48 0-2.83 2.06-5.43 5.94-5.43 3.12 0 5.54 2.22 5.54 5.19 0 3.09-1.95 5.57-4.65 5.57-.91 0-1.76-.47-2.05-1.03l-.56 2.08c-.2.78-.75 1.75-1.12 2.35.85.26 1.75.4 2.68.4 5.52 0 10-4.48 10-10S17.52 2 12 2z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Twitter/X" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">Men</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Sale</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Help</h4>
+            <ul>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Order Tracking</a></li>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About HShop</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Affiliates</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 HShop. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════
+       JAVASCRIPT — Search dropdown UI toggle
+       (wire your own search logic to #searchInput)
+  ═══════════════════════════════════════ -->
+    <script>
+      /* ── Search Dropdown Toggle ── */
+      const searchInput = document.getElementById("searchInput");
+      const searchClear = document.getElementById("searchClear");
+      const searchDropdown = document.getElementById("searchDropdown");
+      const searchWrapper = document.getElementById("searchWrapper");
+
+      searchInput.addEventListener("input", () => {
+        const hasValue = searchInput.value.length > 0;
+        searchClear.hidden = !hasValue;
+        searchDropdown.hidden = !hasValue;
+        searchInput.setAttribute("aria-expanded", hasValue ? "true" : "false");
+        /*
+            ↑ Replace this block with your own database fetch:
+              if (hasValue) {
+                fetchProducts(searchInput.value).then(renderDropdown);
+              }
+          */
+      });
+
+      searchClear.addEventListener("click", () => {
+        searchInput.value = "";
+        searchClear.hidden = true;
+        searchDropdown.hidden = true;
+        searchInput.setAttribute("aria-expanded", "false");
+        searchInput.focus();
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!searchWrapper.contains(e.target)) {
+          searchDropdown.hidden = true;
+          searchInput.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      searchInput.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          searchDropdown.hidden = true;
+          searchInput.setAttribute("aria-expanded", "false");
+        }
+      });
+      searchInput.addEventListener("input", function (event) {
+        let searchText = searchInput.value;
+
+s
+
+
+
+
+
+
+
+
+
+
+        // ajax rquest
+        const xhr = new XMLHttpRequest();
+        xhr.open("GET", "search.php?q=" + encodeURIComponent(searchText), true);
+        xhr.send();
+
+        xhr.onreadystatechange = function () {
+          if (this.readyState == 4 && this.status == 200) {
+            const rst = JSON.parse(this.responseText);
+            searchDropdown.innerHTML = "";
+            rst.forEach(function (item) {
+              const imageSrc =
+                item.image ||
+                item.image_url ||
+                item.photo ||
+                item.thumbnail ||
+                "";
+              const itemHtml = `<a href="${item.url}" class="search-item">
+                <img src="${imageSrc}" alt="${item.name}" class="search-item-image" />
+                <div class="search-item-info">
+                  <p class="search-item-name">${item.name}</p>
+                  <p class="search-item-price">${item.price}</p>
+                </div>
+              </a>`;
+              searchDropdown.insertAdjacentHTML("beforeend", itemHtml);
+            });
+          }
+        };
+      });
+
+      /* ── Filter Group Toggles ── */
+      document.querySelectorAll(".filter-group-toggle").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          btn.setAttribute("aria-expanded", !expanded);
+          const body = btn.nextElementSibling;
+          body.hidden = expanded;
+          btn.querySelector(".toggle-chevron").style.transform = expanded
+            ? ""
+            : "rotate(180deg)";
+        });
+      });
+
+      /* ── View Toggle (grid / list) ── */
+      document.querySelectorAll(".view-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll(".view-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          const grid = document.getElementById("productGrid");
+          grid.dataset.view = btn.dataset.view;
+        });
+      });
+
+      /* ── Size Button Toggle ── */
+      document.querySelectorAll(".size-btn").forEach((btn) => {
+        btn.addEventListener("click", () => btn.classList.toggle("active"));
+      });
+
+      /* ── Color Swatch Toggle ── */
+      document.querySelectorAll(".color-swatch").forEach((btn) => {
+        btn.addEventListener("click", () => btn.classList.toggle("active"));
+      });
+    </script>
+  </body>
+</html>
